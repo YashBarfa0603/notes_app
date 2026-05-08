@@ -26,7 +26,7 @@ A simple and clean Notes App built using Flutter. This application allows users 
 
 ## 📱 Screenshots
 
-_Add your app screenshots here_
+Uploading soon!
 
 ---
 
