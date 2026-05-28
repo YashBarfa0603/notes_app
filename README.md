@@ -1,6 +1,6 @@
 # 📝 Notes App
 
-A simple and clean Notes App built using Flutter. This application allows users to create, update, delete, and manage notes efficiently with local database storage.
+A simple and clean Notes App built using Flutter. This Application allows users to create, update, delete, and manage notes efficiently with local database storage.
 
 ---
 
